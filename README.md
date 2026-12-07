@@ -3,6 +3,11 @@
   <h1>HyperMusicCover-Enhanced</h1>
   <p><strong>An LSPosed module that comprehensively enhances the lock screen experience for HyperOS 4</strong></p>
   <p><strong>全面增强 HyperOS 4 锁屏体验的 LSPosed 模块</strong></p>
+  <p>
+    <img alt="GitHub downloads" src="https://img.shields.io/github/downloads/Lewewe/HyperMusicCover-Enhanced/total?style=flat-square&amp;label=GitHub%20downloads&amp;color=f38caf" />
+    <img alt="LSPosed downloads" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/top.yzc26623.HMCEnhanced/total?style=flat-square&amp;label=LSPosed%20downloads&amp;color=f38caf" />
+    <a href="https://github.com/Lewewe/HyperMusicCover-Enhanced"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Lewewe/HyperMusicCover-Enhanced?style=flat-square&amp;label=Stars&amp;color=yellow" /></a>
+  </p>
 </div>
 
 Source code, full feature list and every release: [Lewewe/HyperMusicCover-Enhanced](https://github.com/Lewewe/HyperMusicCover-Enhanced)
@@ -36,5 +41,20 @@ Source code, full feature list and every release: [Lewewe/HyperMusicCover-Enhanc
 2. Open the app to set it up. 打开应用完成设置。
 
 Telegram: [group / 群组](https://t.me/HyperMusicCoverEnhanced) · [channel / 频道](https://t.me/HyperMusicCoverEnhancedChannel)
+
+## Downloads / 下载量
+
+![APK downloads for HMC-E and its extensions](https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/downloads.svg)
+
+From GitHub Releases of the main repository, updated daily. 数据来自主仓库的 GitHub Releases，每天更新。
+
+## Star history / Star 历史
+
+<a href="https://star-history.com/#Lewewe/HyperMusicCover-Enhanced&Lewewe/HyperCanvas&Lewewe/HyperImmersive&Lewewe/HyperRear&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Lewewe/HyperMusicCover-Enhanced,Lewewe/HyperCanvas,Lewewe/HyperImmersive,Lewewe/HyperRear&type=Date&theme=dark" />
+    <img alt="Star history" src="https://api.star-history.com/svg?repos=Lewewe/HyperMusicCover-Enhanced,Lewewe/HyperCanvas,Lewewe/HyperImmersive,Lewewe/HyperRear&type=Date" />
+  </picture>
+</a>
 
 Licensed under AGPL-3.0.
