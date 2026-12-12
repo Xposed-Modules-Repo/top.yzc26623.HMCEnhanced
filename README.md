@@ -13,19 +13,8 @@
 
 Source code, full feature list and every release: [Lewewe/HyperMusicCover-Enhanced](https://github.com/Lewewe/HyperMusicCover-Enhanced)
 
-<!-- www keeps GIF links from being expanded into video players by GitHub. -->
-<table>
-  <tr>
-    <td width="33%" align="center"><a href="https://www.github.com/user-attachments/assets/a595fdb1-d2a8-4577-b8fd-6eb45711801b"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/outer-screen.gif" width="280" height="320" alt="MIX Flip's Outer Screen / MIX Flip 外屏" /></a></td>
-    <td width="33%" align="center"><a href="https://www.github.com/user-attachments/assets/c54c8275-3e30-4203-89ef-ac75da1efc3e"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/tablet.gif" width="280" height="320" alt="Tablet / 平板" /></a></td>
-    <td width="33%" align="center"><a href="https://www.github.com/user-attachments/assets/61fa2b9f-2046-419b-a061-1031b7704415"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/main-screen.gif" width="280" height="320" alt="Main screen / 主屏幕" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>MIX Flip's Outer Screen<br />MIX Flip 外屏</strong></td>
-    <td align="center"><strong>Tablet<br />平板</strong></td>
-    <td align="center"><strong>Main screen<br />主屏幕</strong></td>
-  </tr>
-</table>
+<p align="center"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/poster-en.webp" width="100%" alt="HyperMusicCover-Enhanced on the main screen, the MIX Flip outer screen and a tablet" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/poster-zh.webp" width="100%" alt="HyperMusicCover-Enhanced 在主屏、MIX Flip 外屏和平板上的效果" /></p>
 
 ## Features
 
