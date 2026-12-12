@@ -13,8 +13,7 @@
 
 Source code, full feature list and every release: [Lewewe/HyperMusicCover-Enhanced](https://github.com/Lewewe/HyperMusicCover-Enhanced)
 
-<p align="center"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/poster-en.webp" width="100%" alt="HyperMusicCover-Enhanced on the main screen, the MIX Flip outer screen and a tablet" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/poster-zh.webp" width="100%" alt="HyperMusicCover-Enhanced 在主屏、MIX Flip 外屏和平板上的效果" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Lewewe/HyperMusicCover-Enhanced/main/docs/images/previews/poster-bi.webp" width="100%" alt="HyperMusicCover-Enhanced on the main screen, the MIX Flip outer screen and a tablet / 主屏、MIX Flip 外屏和平板" /></p>
 
 ## Features
 
