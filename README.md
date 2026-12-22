@@ -19,6 +19,7 @@ Source code, full feature list and every release: [Lewewe/HyperMusicCover-Enhanc
 
 - 🎨 **Big cover art**: a large cover art design for a beautiful, modern music-playing lock screen
 - 🎤 **Lyrics**: synced or word-by-word lyrics, with effects to bring them to life
+- 🧩 **Lock screen widgets**: inspired by iOS 27, battery, alarm and weather widgets right on the lock screen
 - 📊 **Audio-reactive visualizer**: see the real beat of the music, where and in the colors you like
 - 🎛️ **Player styling**: artwork shape, backgrounds, materials, colors and scrolling titles
 - 🔔 **Notifications & AOD**: plays well with the notification stack, HyperOS and ColorOS-style capsules, and the always-on display
@@ -31,6 +32,7 @@ Source code, full feature list and every release: [Lewewe/HyperMusicCover-Enhanc
 
 - 🎨 **大封面**：大尺寸封面，让锁屏的播放界面更好看、更现代
 - 🎤 **歌词**：逐行或逐字歌词，还有让歌词更生动的效果
+- 🧩 **锁屏小组件**：参考 iOS 27，电量、闹钟和天气小组件直接放在锁屏上
 - 📊 **音频律动**：看见音乐真实的节拍，位置和颜色随你定
 - 🎛️ **播放器样式**：封面形状、背景、材质、颜色和滚动标题
 - 🔔 **通知与息屏**：和通知堆叠、HyperOS 与 ColorOS 风格胶囊、息屏显示都配合良好
